@@ -1,0 +1,10 @@
+Serj,Ganjalyan,True
+Serj1,Ganjaly1an,True
+Task10,Her1e,False
+Serj2,an1jalyan,True
+Tas0k1,He1re,False
+Num1,Descr2,True
+Num11,Desc44,False
+Nums,dsgr,False
+ds,fd,False
+dhk,kd,False
